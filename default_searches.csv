@@ -1,0 +1,16 @@
+peak_name,detector,precursor,mz_start,mz_end,rt_start,rt_end
+Cholic acid,FT,407.280308,407.2762,407.2844,5.64,6
+Taurocholic acid,FT,514.284378,514.2792,514.2895,5,5
+Glycocholic acid,FT,464.301708,464.2971,464.3064,3.25,3.75
+Deoxycholic acid,FT,391.285372,391.2815,391.2893,7.31,7.75
+Taurodeoxycholic acid,FT,498.289461,498.2845,498.2944,5,5
+Glycodeoxycholic acid,FT,448.306808,448.3023,448.3113,5,5
+Chenodeoxycholic acid,FT,391.285372,391.2815,391.2893,5,5
+Taurochenodeoxycholic acid,FT,498.289461,498.2845,498.2944,5.75,6.25
+Glycochenodeoxycholic acid,FT,448.306808,448.3023,448.3113,5,5
+Lithocholic acid,FT,375.290468,375.2867,375.2942,5,5
+Taurolithocholic acid,FT,482.294557,482.2897,482.2994,5,5
+Glycolithocholic acid,FT,432.311922,432.3076,432.3162,5,5
+Ursodeoxycholic acid,FT,391.285372,391.2815,391.2893,5,5
+Tauroursodeoxycholic acid,FT,498.289461,498.2845,498.2944,5,5
+Glycoursodeoxycholic acid,FT,448.306825,448.3023,448.3113,5,5
